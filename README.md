@@ -1,34 +1,40 @@
 # Andrii Nakonechnyi
 
-Frontend Developer in Kyiv, Ukraine, with 5+ years of experience in production web apps. I build checkout and payment flows, marketing funnels, and POS and retail platforms with Vue, Nuxt, React, Angular and TypeScript.
+**Senior Frontend Engineer** based in Kyiv, Ukraine. I’ve spent 5+ years building retail checkout, subscription flows and real-time collaboration tools with React, TypeScript, Vue and Nuxt.
 
 [Portfolio](https://androfficial.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/andrii-nkn/) · [Telegram](https://t.me/MistrixOreo)
 
-## Experience
+## Code you can explore
 
-- **Checkbox Group**, January 2026 to present: Posbox, a POS and retail management platform (Vue.js, Nuxt.js, Pinia, Vuetify).
-- **w7g (ex SuitsMe), Genesis Tech**, December 2023 to October 2025: quiz funnels and payment flows for the FABU wellness app (React, Remix, TypeScript), an internal CMS and web game interfaces for SuitsMe (Vue.js).
-- **GetWin**, August 2022 to November 2023: 4HUB, a collaboration platform with video calls and chat (React, WebRTC, WebSocket), and the TeamCollab admin portal (Angular, NgRx).
-- **Abz.agency**, August 2021 to July 2022: SPAs, server-rendered sites, admin panels and shared component libraries.
-
-Commercial code is private. The repositories below are take-home assignments and personal projects.
-
-## Selected projects
-
-| Project | What it is | Stack |
+| Project | What to look for | Built with |
 | --- | --- | --- |
-| [react-time-bridge](https://github.com/androfficial/react-time-bridge) | Time zone converter and meeting planner that finds shared working hours | React 19, TypeScript, Tailwind CSS 4, Radix UI |
-| [vue-ai-chat](https://github.com/androfficial/vue-ai-chat) | AI chat with streaming answers, chat history and an English and Ukrainian UI | Vue 3, TypeScript, Vuetify, Pinia |
-| [portfolio](https://github.com/androfficial/portfolio) | Personal portfolio site with case studies, built to respect reduced motion | Astro, Tailwind CSS, GSAP |
-| [react-attendance-journal](https://github.com/androfficial/react-attendance-journal) | School attendance journal with optimistic updates | React 18, TypeScript, React Query, Material UI |
-| [react-crypto-tracker](https://github.com/androfficial/react-crypto-tracker) | Live cryptocurrency prices over a WebSocket stream | React 18, TypeScript, Tailwind CSS |
-| [vue-ontrack](https://github.com/androfficial/vue-ontrack) | Daily time tracker with an hourly timeline and activity targets | Vue 3, Tailwind CSS, Vite |
+| [AI Chat](https://github.com/androfficial/vue-ai-chat) | Stream a reply, stop generation or edit a message and try again. The UI supports English and Ukrainian. | Vue 3, TypeScript, Pinia |
+| [Time Bridge](https://github.com/androfficial/react-time-bridge) | Find overlapping working hours and compare proposed meetings in each participant’s local time. [Try the planner](https://react-time-bridge.vercel.app/) | React 19, TypeScript, Tailwind CSS |
+| [Attendance Journal](https://github.com/androfficial/react-attendance-journal) | Update a cell immediately and roll it back if the server rejects the change. | React, React Query, Material UI |
+| [Crypto Tracker](https://github.com/androfficial/react-crypto-tracker) | Follow live price changes and reconnect when the data stream drops. | React, TypeScript, WebSocket |
+| [OnTrack](https://github.com/androfficial/vue-ontrack) | Track time by the hour and see progress toward daily goals. | Vue 3, Tailwind CSS, Vite |
+| [Portfolio](https://github.com/androfficial/portfolio) | Explore a split payment example, keyboard navigation and motion controls. | Astro, Tailwind CSS, GSAP |
 
-## Stack
+## Product experience
 
-- **Frameworks:** Vue.js, Nuxt.js, React, Next.js, Remix, Angular, React Native (Expo)
-- **Languages:** TypeScript, JavaScript, HTML, CSS
-- **State and data:** Pinia, Vuex, Redux Toolkit, RTK Query, NgRx, RxJS, REST, WebSocket, WebRTC
-- **UI:** Tailwind CSS, SCSS, Vuetify, Material UI, Angular Material, Storybook
-- **Testing:** Jest, React Testing Library, Vue Test Utils, Cypress
-- **Delivery:** Vite, Webpack, GitHub Actions, GitLab, TeamCity
+**Checkbox Group** · January 2026 to present
+
+I build [Posbox checkout](https://androfficial.github.io/portfolio/#case-posbox) in Vue and Nuxt. Cashiers can split a payment, issue a refund or recover a fiscal receipt after an interruption.
+
+**w7g (ex SuitsMe), Genesis Tech** · December 2023 to October 2025
+
+I owned the frontend of [FABU’s quiz platform](https://androfficial.github.io/portfolio/#case-fabu), which handled most of the product’s paid traffic. I built reusable quiz steps, integrated Solidgate subscriptions and added checkout recovery. For SuitsMe, I developed a CMS and responsive game interfaces with WebGL.
+
+**GetWin** · August 2022 to November 2023
+
+I built video calls, chat and file transfer features for 4HUB with React, WebRTC and WebSocket. I also developed an Angular portal for managing users and access.
+
+**abz.agency** · August 2021 to July 2022
+
+After a two-month internship, I joined the frontend team full-time. I developed web apps, admin panels and browser extensions and helped teams share UI components across projects.
+
+## AI and automation
+
+In a personal workflow, I use Claude Cowork to prepare document revisions from structured facts. Python, Jinja2 and Playwright turn YAML into PDFs and check the text, layout and links. I review the changes before approving each document.
+
+For development, I use Codex agents to work on independent tasks in parallel and Context7 through MCP to check library documentation.
